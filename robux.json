@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "data": {
+    "available": true,
+    "product": "Robux Plus 1s",
+    "robux_available": 988823,
+    "max_instant_order": 5000,
+    "min_robux": 10,
+    "max_robux": 5000,
+    "tiers_count": 6,
+    "auto_enabled": true,
+    "rate": 220.000
+  "timestamp": "2026-13-12T19:40:00+07:00"
+}
